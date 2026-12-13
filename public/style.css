@@ -431,3 +431,41 @@ h2 {
   background-color: var(--primary);
   color: var(--white);
 }
+
+.judul-love {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 8px 0 4px;
+}
+
+.judul-love h1 {
+  margin: 0;
+}
+
+.love-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background-color: #f0f6ff;
+  color: #322ac9;
+  border: 2px solid #a8b1ff;
+  border-radius: 999px;
+  padding: 6px 14px;
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: transform 0.12s ease, background-color 0.2s ease;
+}
+
+.love-btn:hover {
+  background-color: #ffe3e3;
+}
+
+.love-btn:active {
+  transform: scale(1.12);
+}
+

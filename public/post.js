@@ -64,3 +64,51 @@ async function deletePost() {
     alert("API belum menyala. Cek terminal blog-api.");
   }
 }
+
+function ambilLove(postId) {
+  if (!postId) return 0;
+  const tersimpan = localStorage.getItem(`love_post_${postId}`);
+  return Number(tersimpan) || 0;
+}
+
+function simpanLove(postId, jumlah) {
+  if (!postId) return;
+  localStorage.setItem(`love_post_${postId}`, String(jumlah));
+}
+
+async function muatDetail() {
+  tulisPesan("Memuat postingan...");
+  try {
+    const respon = await fetch(API + "/api/posts/" + id);
+    if (respon.ok) {
+      const post = await respon.json();
+      const jumlahLove = ambilLove(id);
+      document.title = post.title;
+      wadah.innerHTML = `
+      <img src="${post.cover_url}" alt="${post.title}">
+      <span class="tag">${post.tag}</span>
+      <div class="judul-love">
+        <h1>${post.title}</h1>
+        <button type="button" class="love-btn" onclick="tambahLove()" aria-label="Sukai postingan">
+          <span>♥</span>
+          <span id="jumlah-love">${jumlahLove}</span>
+        </button>
+      </div>
+      <time>${formatTanggal(post.created_at)}</time>
+      <p>${post.content}</p>`;
+    } else {
+      tulisPesan("Postingan tidak ditemukan.");
+    }
+  } catch (error) {
+    tulisPesan("API belum menyala. Cek terminal blog-api.");
+  }
+}
+
+function tambahLove() {
+  const elemenJumlah = document.getElementById("jumlah-love");
+  if (!elemenJumlah) return;
+
+  const angkaBaru = (Number(elemenJumlah.textContent) || 0) + 1;
+  elemenJumlah.textContent = angkaBaru;
+  simpanLove(id, angkaBaru);
+}
