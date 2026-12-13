@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me, Kurt.</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Kepala website: logo menu navigasi -->
+    <header class="site-header">
+        <a href="index.html" class="logo">Kurt's Sketchbook</a>
+        <nav class="menu">
+            <a href="index.html">Home</a>
+            <a href="galeri.html">Gallery</a>
+            <a href="tentang.html" class="aktif">About Me</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="tentang">
+            <a href="ocinfo.html" id="soundButton" class="chibi-link">
+                <img src="img/Kurts_Ulysees_20260411233444.png" alt="Play Sound" class="foto-Chibi">
+            </a>
+            <audio id="clickSound" src="img/squeaky_toy.mp3" preload="auto"></audio>
+
+            <div>
+                <h1>About Me</h1>
+                <p>Kurt here, I'm an illustrator who likes to illustrate.</p>
+                <h2>Things I like:</h2>
+                <ul>
+                    <li>RPGs, ARGs, visual novels, animanga and the like.</li>
+                    <li>Illustrating and creating!</li>
+                    <li>Writing stories.</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; <span id="tahun"></span> Kurt's Sketchbook</p>
+    </footer>
+
+    <!-- Script Javascript diletakkan disini -->
+    <script>
+        // Isi tahun sekarang ke footer secara otomatis
+        const tahun = document.getElementById("tahun");
+        tahun.textContent = new Date().getFullYear();
+    </script>
+    <script src="script.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Postingan - Kurt's Sketchbook</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Kepala website: logo menu navigasi -->
+    <header class="site-header">
+      <a href="index.html" class="logo">Kurt's Sketchbook</a>
+      <nav class="menu">
+        <a href="index.html" class="aktif">Home</a>
+        <a href="galeri.html">Gallery</a>
+        <a href="tentang.html">About Me</a>
+      </nav>
+    </header>
+
+    <main class="sempit">
+      <div class="action-bar">
+        <a href="index.html" class="kembali"> &larr; Kembali ke Beranda </a>
+      <button class="delete-btn" onclick="deletePost()">X</button>
+      </div>
+      
+      <!-- Wadah kosong: isi dicetak oleh post.js -->
+      <article id="detail-post" class="detail-post"></article>
+
+      
+    </main>
+
+    <footer class="site-footer">
+      <p>
+        &copy;<span id="bulan"></span> <span id="tahun"></span> Kurt's
+        Sketchbook
+      </p>
+    </footer>
+    <!-- Script Javascript diletakkan disini -->
+    <script src="post.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

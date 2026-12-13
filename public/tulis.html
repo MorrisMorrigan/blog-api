@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tulis Postingan</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Kepala website: logo menu navigasi -->
+    <header class="site-header">
+      <a href="index.html" class="logo">Kurt's Sketchbook</a>
+      <nav class="menu">
+        <a href="index.html" class="aktif">Home</a>
+        <a href="galeri.html">Gallery</a>
+        <a href="tentang.html">About Me</a>
+      </nav>
+    </header>
+
+    <main class="sempit">
+      <a href="index.html" class="kembali"> &larr; Kembali ke Beranda </a>
+      <!-- Wadah kosong: isi dicetak oleh post.js -->
+      <h1>Tulis Postingan</h1>
+      <form id="form-post" class="detail-post form-tulis">
+        <label>Judul <input name="title" /></label>
+        <label
+          >Tag
+          <select name="tag">
+            <option>Inspirasi</option>
+            <option>Ilustrasi</option>
+            <option>Daily</option>
+          </select>
+        </label>
+        <label>Cover <input name="cover_url" /></label>
+        <label>Isi <textarea name="content"></textarea></label>
+        <button type="submit">Terbitkan</button>
+        <p id="pesan" class="pesan"></p>
+      </form>
+    </main>
+
+    <footer class="site-footer">
+      <p>
+        &copy;<span id="bulan"></span> <span id="tahun"></span> Kurt's
+        Sketchbook
+      </p>
+    </footer>
+    <!-- Script Javascript diletakkan disini -->
+    <script src="tulis.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

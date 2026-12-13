@@ -1,0 +1,56 @@
+[
+    {
+        "id": 5,
+        "judul": "Chibi by SivaMeime",
+        "tag": "Inspirasi",
+        "tanggal":"12 Mei 2025",
+        "cover_url": "img/Kurts_Ulysees_20260411233444.png",
+        "content": "chibi not made by me.",
+        "created_at": "2025-06-15"
+    },
+    {
+        "id": 4,
+        "judul": "Chibi Pin",
+        "tag": "Ilustrasi",
+        "tanggal":"20 Mei 2025",
+        "cover_url": "img/UlyssesChibiPin.png",
+        "content": "chibi not made by me.",
+        "created_at": "2025-06-15"
+    },
+    {
+        "id": 3,
+        "judul": "Eulalie Lovesick",
+        "tag": "Ilustrasi",
+        "tanggal":"2 Juni 2025",
+        "cover_url": "img/LoveHeart.png",
+        "content": "chibi not made by me.",
+        "created_at": "2025-06-15"
+    },
+    {
+        "id": 2,
+        "judul": "Blue Jellyfish",
+        "tag": "Inspirasi",
+        "tanggal":"15 Juni 2025",
+        "cover_url": "img/bioluminescent-blue-jellyfish-gracefully-drifts-through-dark-water-with-flowing-tentacles-free-photo.jpg",
+        "content": "chibi not made by me.",
+        "created_at": "2025-06-15"
+    },
+    {
+        "id": 1,
+        "judul": "Daily",
+        "tag": "Daily",
+        "tanggal":"20 Mei 2025",
+        "cover_url": "img/cove2.svg",
+        "content": "chibi not made by me.",
+        "created_at": "2025-06-15"
+    },
+    {
+        "id": 0,
+        "judul": "Proses Gambar dari sketsa ke warna",
+        "tag": "Ilustrasi",
+        "tanggal":"20 Mei 2025",
+        "cover_url": "img/cove2.svg",
+        "content": "chibi not made by me.",
+        "created_at": "2025-06-15"
+    }
+]

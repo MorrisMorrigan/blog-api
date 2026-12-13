@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Postingan - Kurt's Sketchbook</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Kepala website: logo menu navigasi -->
+     <header class="site-header">
+        <a href="index.html" class="logo">Kurt's Sketchbook</a>
+        <nav class="menu">
+            <a href="index.html" class="aktif">Home</a>
+            <a href="galeri.html">Gallery</a>
+            <a href="tentang.html">About Me</a>
+        </nav>
+     </header>
+
+     <main>
+        <section class="hero">
+            <h1>Hello, I'm <a class="rickroll" href="tentang.html">Kurt</a>.</h1>
+            <p>A Digital Illustrator, this is my website!</p>
+        </section>
+        <h2 class="judul-seksi"> ~ Postingan Terbaru</h2>
+        <div class="filter">
+            <button class="tombol-filter aktif"
+                data-tag="Semua">Semua</button>
+            <button class="tombol-filter"
+                data-tag="Inspirasi">Inspirasi</button>
+            <button class="tombol-filter"
+                data-tag="Ilustrasi">Ilustrasi</button>
+            <button class="tombol-filter"
+                data-tag="Daily">Daily</button> 
+        </div>
+        <div id="daftar-post" class="daftar-post"></div>
+     </main>
+
+     <a href="tulis.html" class="fab-tulis" aria-label="Buat Postingan Baru">+ Buat Post</a>
+
+
+     <footer class="site-footer">
+        <p>&copy;<span id="bulan"></span> <span id="tahun"></span> Kurt's Sketchbook</p>
+     </footer>
+     <!-- Script Javascript diletakkan disini -->
+        <script src="blog.js"></script>
+        <script src="script.js"></script>
+</body>
+</html>

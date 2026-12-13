@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me, Kurt.</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Kepala website: logo menu navigasi -->
+    <header class="site-header">
+        <a href="index.html" class="logo">Kurt's Sketchbook</a>
+        <nav class="menu">
+            <a href="index.html" class="aktif">Home</a>
+            <a href="galeri.html">Gallery</a>
+            <a href="tentang.html">About Me</a>
+        </nav>
+    </header>
+
+    <!-- Hidden Audio Element -->
+     <audio id="click-sound" src="img/squeaky_toy.mp3" preload="auto"></audio>
+
+  <main class="about-container">
+    <button class="png-button" id="sound-btn" aria-label="Play sound">
+    <img src="img/Kurts_Ulysees_20260411233447.png" alt="Grumpy-Ulysses">
+    </button>
+    
+    <section class="about-content">
+      <h1>All About My OCs</h1>
+      <h2>Ulysss Castillo</h2>
+      <p>
+        Ulysses is a stern, commanding young woman who cannot stand not being taken seriously, whether due to her height or her youthfulness in comparison to her colleagues. 
+        In spite of her unapproachable exterior, she is well-intentioned and takes her responsibility seriously. 
+        No matter how many of her fellow Agents may dislike her for it.
+      </p>
+
+      <p a href="index.html">Return?</p>
+      </div>
+    </section>
+  </main>
+
+    <footer class="site-footer">
+        <p>&copy; <span id="tahun"></span> Kurt's Sketchbook</p>
+    </footer>
+    <!-- Script Javascript diletakkan disini -->
+     <script>
+        // Isi tahun sekarang ke footer secara otomatis
+        const tahun = document.getElementById("tahun");
+        tahun.textContent = new Date().getFullYear();
+    </script>
+
+    <script>
+      const button = document.getElementById('sound-btn');
+      const sound = document.getElementById('click-sound');
+
+      button.addEventListener('click', () => {
+        sound.currentTime = 0;
+        sound.play();
+      });
+    </script>
+
+</body>
+
+</html>
