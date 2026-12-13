@@ -328,41 +328,44 @@ h2 {
 }
 
 /* 15. Form Tulis Postingan */
-.form-tulis { 
-  display: grid; 
-  gap: 12px; }
+.form-tulis {
+  display: grid;
+  gap: 12px;
+}
 
 .form-tulis label {
-display: grid; 
-gap: 4px; 
-font-weight: 700;
+  display: grid;
+  gap: 4px;
+  font-weight: 700;
 }
 
-.form-tulis input, 
+.form-tulis input,
 .form-tulis select,
 .form-tulis textarea {
-font: inherit; 
-padding: 8px 12px;
-border: 1px solid var(--line); 
-border-radius: 8px;
+  font: inherit;
+  padding: 8px 12px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
 }
 
-.form-tulis textarea { 
-  min-height: 120px; 
+.form-tulis textarea {
+  min-height: 120px;
 }
 
 .form-tulis button {
-font: inherit; 
-font-weight: 700; 
-cursor: pointer;
-padding: 8px 16px; 
-border: none; 
-border-radius: 20px;
-background-color: var(--primary); 
-color: var(--white);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 20px;
+  background-color: var(--primary);
+  color: var(--white);
 }
 
-.pesan { font-weight: 700; }
+.pesan {
+  font-weight: 700;
+}
 
 .delete-btn {
   font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
@@ -396,10 +399,35 @@ color: var(--white);
   border-radius: 999px;
   border: 2px solid var(--tertiary);
   box-shadow: 0 6px 16px rgba(6, 53, 124, 0.25);
-  transition: transform 0.2s ease, background-color 0.2s ease;
+  transition:
+    transform 0.2s ease,
+    background-color 0.2s ease;
 }
 
 .fab-tulis:hover {
   background-color: #0b4da8;
   transform: translateY(-2px);
+}
+
+/* 16. Tombol Filter */
+.filter {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+.tombol-filter {
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  padding: 6px 14px;
+  border-radius: 20px;
+  border: 1px solid var(--line);
+  background-color: var(--white);
+  color: var(--primary);
+}
+.tombol-filter:hover,
+.tombol-filter.aktif {
+  background-color: var(--primary);
+  color: var(--white);
 }

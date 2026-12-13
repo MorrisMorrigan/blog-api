@@ -40,10 +40,14 @@ function tampilkanPosts(daftar) {
 }
 
 // 6. Minta daftar postingan ke API
-async function muatPosts() {
+async function muatPosts(tag) {
   tulisPesan("Memuat postingan...");
+  let alamat = API + "/api/posts";
+  if (tag && tag !=="Semua") {
+    alamat = alamat +"?tag="+ tag;
+  }
   try {
-    const respon = await fetch(API + "/api/posts");
+    const respon = await fetch(alamat);
     const posts = await respon.json();
     tampilkanPosts(posts);
   } catch (error) {
@@ -52,3 +56,21 @@ async function muatPosts() {
 }
 
 muatPosts();
+
+// 7. Tombol filter: minta ulang ke API dengan tag yang diklik
+const semuaTombol = document.querySelectorAll(".tombol-filter");
+
+semuaTombol.forEach(function(tombol) {
+  tombol.addEventListener("click",function() {
+    muatPosts(tombol.dataset.tag);
+    semuaTombol.forEach(function(t) {
+      t.classList.remove("aktif");
+    });
+    tombol.classList.add("aktif");
+    });
+});
+
+// P5: semua data diambil, browser yang memilah
+posts.filter(function(post) {
+  return post.tag === tag;
+});
