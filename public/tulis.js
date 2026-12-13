@@ -1,5 +1,4 @@
 // 1. Alamat API & elemen di tulis.html
-const API = "http://localhost:3000";
 const form = document.getElementById("form-post");
 const pesan = document.getElementById("pesan");
 

@@ -1,5 +1,4 @@
 // 1. Alamat API(lihat README.md di folder blog-api)
-const API = "http://localhost:3000";
 const wadah = document.getElementById("daftar-post");
 
 // 2. Ubah "2025-06-02" menjadi "2 Juni 2025

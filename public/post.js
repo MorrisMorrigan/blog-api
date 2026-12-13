@@ -1,5 +1,4 @@
 // 1. Alamat API & id dari alamat post.html?id=5
-const API = "http://localhost:3000";
 const wadah = document.getElementById("detail-post");
 const id = new URLSearchParams(location.search).get("id");
 
